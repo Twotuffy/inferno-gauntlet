@@ -1,1 +1,1 @@
-
+- run: unzip -o .github/workflows/inferno_gauntlet_project.zip -d project
